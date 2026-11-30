@@ -1,0 +1,25 @@
+# Dynare preprocessor output (regenerated on every run)
++*/
+*/model/bytecode/
+*_dynamic.m
+*_static.m
+*.log
+*.eps
+*.fig
+
+# Dynare run folders (<modname>/Output, graphs, metropolis, prior)
+matlab/model7_linear/
+matlab/part2_habits/model3_sensitive_analysis/
+matlab/part3_moments/model*_ME/
+matlab/part4_estimation/model7_linear_ME/
+
+# Intermediate files written by the run_part*.m scripts
+parameters.mat
+data_estimation.mat
+part*_results.mat
+*_results.mat
+
+# OS / editor
+.DS_Store
+__MACOSX/
+*.asv
